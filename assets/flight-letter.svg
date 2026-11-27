@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="154 136 382 290" fill="none">
+<defs>
+    <radialGradient id="haze"><stop stop-color="#51457d" stop-opacity=".66"/><stop offset=".55" stop-color="#2b2856" stop-opacity=".38"/><stop offset="1" stop-color="#14132e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="planet" cx=".32" cy=".21" r=".79"><stop stop-color="#e3ad88"/><stop offset=".3" stop-color="#9d6989"/><stop offset=".69" stop-color="#4c3d70"/><stop offset="1" stop-color="#201b43"/></radialGradient>
+    <radialGradient id="moon" cx=".3" cy=".25" r=".75"><stop stop-color="#a9a2ca"/><stop offset=".55" stop-color="#575780"/><stop offset="1" stop-color="#252744"/></radialGradient>
+    <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fae2b8"/><stop offset=".52" stop-color="#d5aa7e"/><stop offset="1" stop-color="#94677c"/></linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2=".75" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff0ca"/><stop offset="1" stop-color="#d6a178"/></linearGradient>
+    <linearGradient id="trail"><stop stop-color="#a094ed" stop-opacity="0"/><stop offset=".65" stop-color="#a89bed" stop-opacity=".45"/><stop offset="1" stop-color="#f6cf98"/></linearGradient>
+    <radialGradient id="wax" cx=".35" cy=".2"><stop stop-color="#b86476"/><stop offset="1" stop-color="#713554"/></radialGradient>
+    <pattern id="grain" width="7" height="9" patternUnits="userSpaceOnUse"><path d="M1 2h1m3 4h1M3 8h1" stroke="#261b3a" stroke-opacity=".12" stroke-width=".55"/></pattern>
+    <filter id="shadow" x="-.4" y="-.6" width="1.8" height="2.3"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0b071c" flood-opacity=".87"/><feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#dba780" flood-opacity=".24"/></filter>
+    <clipPath id="planet-cut"><circle cx="528" cy="152" r="74"/></clipPath>
+    <path id="spark" d="M0-13C1-3 4-1 12 0 4 1 1 4 0 13-1 4-4 1-12 0-4-1-1-3 0-13Z"/>
+  </defs>
+  <g transform="translate(344 285) rotate(-15)" filter="url(#shadow)">
+    <rect x="-130" y="-78" width="260" height="156" rx="11" fill="url(#paper)" stroke="#ffe8c4" stroke-width="1.8"/>
+    <path d="m-127 70 105-90a34 34 0 0 1 44 0l105 90a11 11 0 0 1-9 8h-236a11 11 0 0 1-9-8Z" fill="#dfb28b" stroke="#a87d74"/>
+    <path d="M-127-72q4-6 13-6h228q9 0 13 6L23 16q-23 19-46 0Z" fill="url(#fold)" stroke="#fff0ce" stroke-width="1.4"/>
+    <rect x="-130" y="-78" width="260" height="156" rx="11" fill="url(#grain)"/>
+    <path d="m-117-67 97 79m137-79L20 12" stroke="#a37870" stroke-opacity=".54" stroke-dasharray="2 4"/>
+    <path d="M-110 51h32m-32 7h24m-24 7h19" stroke="#8d6973" stroke-opacity=".55"/>
+    <path d="M75-62h35v28H75z" stroke="#ac7c79" stroke-dasharray="2 2"/>
+    <use href="#spark" transform="translate(92 -48) scale(.66)" fill="#9d6c76"/>
+    <g transform="translate(0 16)">
+      <path d="M22-5C25 2 20 7 18 13S8 22 1 21C-6 22-13 20-18 14-23 9-24 1-21-6-19-13-13-20-6-19 2-23 8-19 14-17 19-15 22-10 22-5Z" fill="url(#wax)" stroke="#db8f92" stroke-width="1.5"/>
+      <circle r="15" stroke="#e9a5a1" stroke-opacity=".66"/>
+      <use href="#spark" transform="scale(.8)" fill="#f5baaa"/>
+    </g>
+  </g>
+</svg>
